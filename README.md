@@ -18,10 +18,14 @@
 
 ## 🔭 Currently Working On
 
+<img src="assets/dev-mascot.jpg" alt="Developer at a glowing laptop" width="220" align="right" />
+
 - 🧩 Back-end microservices with **PHP/Laravel**, talking to each other over **RabbitMQ**
 - 🔐 Partner API integrations — inbound/outbound callbacks with request-signature verification
 - 📈 Transaction processing and reporting services where every number has to reconcile
 - 🖥️ Front-end dashboards with **Vue/Nuxt** and **React**
+
+<br clear="right"/>
 
 <div align="center">
   <img src="assets/divider.svg" alt="" width="100%" />
@@ -144,14 +148,22 @@
 
 ## 🤝 ติดต่อผม
 
-<p align="center">
-  <a href="https://www.linkedin.com/in/kamonsak-banpatathi" target="_blank">
-    <img src="https://img.shields.io/badge/in-LinkedIn-161b22?style=for-the-badge&labelColor=0d1117" alt="LinkedIn" />
-  </a>
-  <a href="mailto:kamonsak.go@gmail.com">
-    <img src="https://img.shields.io/badge/Gmail-0d1117?style=for-the-badge&logo=gmail&logoColor=00ff9f" alt="Gmail" />
-  </a>
-</p>
+<table align="center">
+  <tr>
+    <td width="240" align="center">
+      <img src="assets/robot.jpg" alt="Robot holding a holographic code panel" width="220" />
+    </td>
+    <td align="center">
+      <p>สนใจคุยเรื่องงาน back-end, API integration หรืออยากให้ช่วยดูระบบ — ทักมาได้เลยครับ</p>
+      <a href="https://www.linkedin.com/in/kamonsak-banpatathi" target="_blank">
+        <img src="https://img.shields.io/badge/in-LinkedIn-161b22?style=for-the-badge&labelColor=0d1117" alt="LinkedIn" />
+      </a>
+      <a href="mailto:kamonsak.go@gmail.com">
+        <img src="https://img.shields.io/badge/Gmail-0d1117?style=for-the-badge&logo=gmail&logoColor=00ff9f" alt="Gmail" />
+      </a>
+    </td>
+  </tr>
+</table>
 
 <p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=16&duration=4000&pause=1000&color=00FF9F&center=true&vCenter=true&width=500&lines=%22Code.+Build.+Ship.+Repeat.%22;%3C%2F%3E+with+%E2%9D%A4+from+Thailand" alt="Quote" />
