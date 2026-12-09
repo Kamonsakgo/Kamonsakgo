@@ -91,12 +91,12 @@
 
   <!-- subtitle -->
   <text x="450" y="205" font-family="'Courier New', monospace" font-size="24" text-anchor="middle"
-        fill="#00e5ff" filter="url(#glowSmall)" letter-spacing="3">⚡ BACKEND DEVELOPER ⚡</text>
+        fill="#00e5ff" filter="url(#glowSmall)" letter-spacing="3">⚡ FULL-STACK DEVELOPER ⚡</text>
 
   <!-- typed tagline + cursor -->
   <g font-family="'Courier New', monospace" font-size="17">
-    <text x="450" y="242" text-anchor="middle" fill="#8b949e" letter-spacing="1">&gt; Go · Python · PHP · Microservices · Cloud</text>
-    <rect x="688" y="228" width="10" height="18" fill="#00ff9f">
+    <text x="450" y="242" text-anchor="middle" fill="#8b949e" letter-spacing="1">&gt; Go · PHP/Laravel · Python · Vue · Microservices</text>
+    <rect x="730" y="228" width="10" height="18" fill="#00ff9f">
       <animate attributeName="opacity" values="1;1;0;0" keyTimes="0;0.5;0.5;1" dur="1s" repeatCount="indefinite"/>
     </rect>
   </g>
