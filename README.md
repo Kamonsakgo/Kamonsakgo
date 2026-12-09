@@ -30,8 +30,12 @@
     <td><img src="https://skillicons.dev/icons?i=ts,vue,nuxtjs,react,vite&theme=dark" height="40" alt="TypeScript, Vue, Nuxt, React, Vite" /></td>
   </tr>
   <tr>
-    <td><b>Data &amp; Ops</b></td>
-    <td><img src="https://skillicons.dev/icons?i=mysql,mongodb,rabbitmq,docker,aws,githubactions&theme=dark" height="40" alt="MySQL, MongoDB, RabbitMQ, Docker, AWS, GitHub Actions" /></td>
+    <td><b>Data</b></td>
+    <td><img src="https://skillicons.dev/icons?i=mysql,mongodb,rabbitmq&theme=dark" height="40" alt="MySQL, MongoDB, RabbitMQ" /></td>
+  </tr>
+  <tr>
+    <td><b>Deploy &amp; Ops</b></td>
+    <td><img src="https://skillicons.dev/icons?i=docker,aws,vercel,githubactions&theme=dark" height="40" alt="Docker, AWS, Vercel, GitHub Actions" />&nbsp;<img src="assets/forge.svg" height="40" alt="Laravel Forge" /></td>
   </tr>
 </table>
 
