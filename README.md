@@ -1,6 +1,6 @@
 <div align="center">
   <a href="https://kamonsakgo.github.io/Kamonsakgo/">
-    <img src="assets/header.svg" alt="Kamonsak — Backend Developer" width="100%" />
+    <img src="assets/header.svg" alt="Kamonsak — Full-Stack Developer" width="100%" />
   </a>
 </div>
 
@@ -20,7 +20,7 @@
 
 <img src="assets/dev-mascot.jpg" alt="Developer at a glowing laptop" width="220" align="right" />
 
-- 🧩 Back-end microservices with **PHP/Laravel**, talking to each other over **RabbitMQ**
+- 🧩 Microservices with **PHP/Laravel**, talking to each other over **RabbitMQ**
 - 🔐 Partner API integrations — inbound/outbound callbacks with request-signature verification
 - 📈 Transaction processing and reporting services where every number has to reconcile
 - 🖥️ Front-end dashboards with **Vue/Nuxt** and **React**
@@ -154,7 +154,7 @@
       <img src="assets/robot.jpg" alt="Robot holding a holographic code panel" width="220" />
     </td>
     <td align="center">
-      <p>สนใจคุยเรื่องงาน back-end, API integration หรืออยากให้ช่วยดูระบบ — ทักมาได้เลยครับ</p>
+      <p>สนใจคุยเรื่องงาน full-stack, API integration หรืออยากให้ช่วยดูระบบ — ทักมาได้เลยครับ</p>
       <a href="https://www.linkedin.com/in/kamonsak-banpatathi" target="_blank">
         <img src="https://img.shields.io/badge/in-LinkedIn-161b22?style=for-the-badge&labelColor=0d1117" alt="LinkedIn" />
       </a>
