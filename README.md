@@ -84,7 +84,7 @@
   </tr>
 </table>
 
-<img src="assets/microservices.jpg" alt="Isometric illustration of services connected by data streams" width="100%" />
+<img src="assets/microservices-strip.jpg" alt="Isometric illustration of services connected by data streams" width="100%" />
 
 ## 📊 Dev Stats
 
