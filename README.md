@@ -2,23 +2,14 @@
   <a href="https://kamonsakgo.github.io/Kamonsakgo/">
     <img src="assets/header.svg" alt="Kamonsak — Full-Stack Developer" width="100%" />
   </a>
-</div>
-
-<p align="center">
-  <img src="https://visitor-badge.laobi.icu/badge?page_id=Kamonsakgo.Kamonsakgo&left_color=%230d1117&right_color=%2321262d&left_text=Profile%20Views" alt="Profile views" />
-</p>
-
-<div align="center">
   <a href="https://kamonsakgo.github.io/Kamonsakgo/">
-    <img src="assets/terminal.svg" alt="Terminal intro" width="92%" />
+    <img src="assets/terminal.svg" alt="whoami: Kamonsak, Full-Stack Developer in Bangkok · kamonsak.go@gmail.com" width="92%" />
   </a>
 </div>
 
-<br/>
-
 ## 🔭 Currently Working On
 
-<img src="assets/dev-mascot.jpg" alt="Developer at a glowing laptop" width="220" align="right" />
+<img src="assets/dev-mascot.jpg" alt="Developer at a glowing laptop" width="200" align="right" />
 
 - 🧩 Microservices with **PHP/Laravel**, talking to each other over **RabbitMQ**
 - 🔐 Partner API integrations — inbound/outbound callbacks with request-signature verification
@@ -27,36 +18,22 @@
 
 <br clear="right"/>
 
-<div align="center">
-  <img src="assets/divider.svg" alt="" width="100%" />
-</div>
-
 ## ⚡ Tech Stack
 
-<div align="center">
-
-**⚙️ Languages & Frameworks**
-
-<img src="https://skillicons.dev/icons?i=go,py,php,ts,laravel,django&theme=dark" alt="Languages" />
-
-<img src="https://img.shields.io/badge/Gin-161b22?style=for-the-badge&logo=go&logoColor=00ff9f" alt="Gin" />
-<img src="https://img.shields.io/badge/Fiber-161b22?style=for-the-badge&logo=go&logoColor=00e5ff" alt="Fiber" />
-
-**🖥️ Front-end**
-
-<img src="https://skillicons.dev/icons?i=vue,nuxtjs,react,vite&theme=dark" alt="Front-end" />
-
-**🗄️ Data & Messaging · ☁️ DevOps · 🛠️ Tools**
-
-<img src="https://skillicons.dev/icons?i=mysql,mongodb,rabbitmq,docker,aws,linux&theme=dark" alt="Data and DevOps" />
-
-<img src="https://skillicons.dev/icons?i=git,githubactions,postman,bash&theme=dark" alt="Tools" />
-
-</div>
-
-<div align="center">
-  <img src="assets/divider.svg" alt="" width="100%" />
-</div>
+<table>
+  <tr>
+    <td width="130"><b>Back-end</b></td>
+    <td><img src="https://skillicons.dev/icons?i=php,laravel,go,py,django&theme=dark" height="40" alt="PHP, Laravel, Go, Python, Django" /></td>
+  </tr>
+  <tr>
+    <td><b>Front-end</b></td>
+    <td><img src="https://skillicons.dev/icons?i=ts,vue,nuxtjs,react,vite&theme=dark" height="40" alt="TypeScript, Vue, Nuxt, React, Vite" /></td>
+  </tr>
+  <tr>
+    <td><b>Data &amp; Ops</b></td>
+    <td><img src="https://skillicons.dev/icons?i=mysql,mongodb,rabbitmq,docker,aws,githubactions&theme=dark" height="40" alt="MySQL, MongoDB, RabbitMQ, Docker, AWS, GitHub Actions" /></td>
+  </tr>
+</table>
 
 ## 🚀 Featured Projects
 
@@ -107,64 +84,31 @@
   </tr>
 </table>
 
-<div align="center">
-  <img src="assets/divider.svg" alt="" width="100%" />
-</div>
+<img src="assets/microservices.jpg" alt="Isometric illustration of services connected by data streams" width="100%" />
 
-## 🛰️ Microservices in Motion
+## 📊 Dev Stats
 
-<div align="center">
-  <img src="assets/microservices.jpg" alt="Isometric illustration of services connected by data streams" width="100%" />
-</div>
+<a href="https://kamonsakgo.github.io/Kamonsakgo/">
+  <img src="https://raw.githubusercontent.com/Kamonsakgo/Kamonsakgo/stats/stats.svg" alt="Dev stats — public and private work, updated nightly" width="100%" />
+</a>
 
-<div align="center">
-  <a href="https://kamonsakgo.github.io/Kamonsakgo/">
-    <img src="assets/pipeline.svg" alt="Animated microservices pipeline" width="100%" />
-  </a>
-</div>
-
-<div align="center">
-  <img src="assets/divider.svg" alt="" width="100%" />
-</div>
-
-## 📊 Dev Stats <sub><sup>— real data (public + private), refreshed nightly</sup></sub>
-
-<div align="center">
-  <a href="https://kamonsakgo.github.io/Kamonsakgo/">
-    <img src="https://raw.githubusercontent.com/Kamonsakgo/Kamonsakgo/stats/stats.svg" alt="Dev stats — updated daily" width="100%" />
-  </a>
-  <sub><a href="https://kamonsakgo.github.io/Kamonsakgo/">→ click for the full dashboard — per-day commits, streaks, languages</a></sub>
-</div>
-
-<br/>
-
-<div align="center">
-  <img src="https://raw.githubusercontent.com/Kamonsakgo/Kamonsakgo/output/github-snake.svg" alt="Snake eating the contribution graph" width="100%" />
-</div>
-
-<div align="center">
-  <img src="assets/divider.svg" alt="" width="100%" />
-</div>
+<sub>Public + private repositories, refreshed nightly · <a href="https://kamonsakgo.github.io/Kamonsakgo/">open the full dashboard</a></sub>
 
 ## 🤝 ติดต่อผม
 
-<table align="center">
+<table>
   <tr>
-    <td width="240" align="center">
-      <img src="assets/robot.jpg" alt="Robot holding a holographic code panel" width="220" />
+    <td width="200" align="center">
+      <img src="assets/robot.jpg" alt="Robot holding a holographic code panel" width="180" />
     </td>
-    <td align="center">
+    <td>
       <p>สนใจคุยเรื่องงาน full-stack, API integration หรืออยากให้ช่วยดูระบบ — ทักมาได้เลยครับ</p>
       <a href="https://www.linkedin.com/in/kamonsak-banpatathi" target="_blank">
-        <img src="https://img.shields.io/badge/in-LinkedIn-161b22?style=for-the-badge&labelColor=0d1117" alt="LinkedIn" />
+        <img src="https://img.shields.io/badge/LinkedIn-161b22?style=for-the-badge&logo=linkedin&logoColor=00e5ff" alt="LinkedIn" />
       </a>
       <a href="mailto:kamonsak.go@gmail.com">
-        <img src="https://img.shields.io/badge/Gmail-0d1117?style=for-the-badge&logo=gmail&logoColor=00ff9f" alt="Gmail" />
+        <img src="https://img.shields.io/badge/Gmail-161b22?style=for-the-badge&logo=gmail&logoColor=00ff9f" alt="Gmail" />
       </a>
     </td>
   </tr>
 </table>
-
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=16&duration=4000&pause=1000&color=00FF9F&center=true&vCenter=true&width=500&lines=%22Code.+Build.+Ship.+Repeat.%22;%3C%2F%3E+with+%E2%9D%A4+from+Thailand" alt="Quote" />
-</p>
