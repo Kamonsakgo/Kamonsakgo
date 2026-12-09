@@ -23,19 +23,41 @@
 <table>
   <tr>
     <td width="130"><b>Back-end</b></td>
-    <td><img src="https://skillicons.dev/icons?i=php,laravel,go,py,django&theme=dark" height="40" alt="PHP, Laravel, Go, Python, Django" /></td>
+    <td>
+      <a href="https://www.php.net"><img src="https://skillicons.dev/icons?i=php&theme=dark" width="40" height="40" alt="PHP" title="PHP" /></a>&nbsp;
+      <a href="https://laravel.com"><img src="https://skillicons.dev/icons?i=laravel&theme=dark" width="40" height="40" alt="Laravel" title="Laravel" /></a>&nbsp;
+      <a href="https://go.dev"><img src="https://skillicons.dev/icons?i=go&theme=dark" width="40" height="40" alt="Go" title="Go" /></a>&nbsp;
+      <a href="https://www.python.org"><img src="https://skillicons.dev/icons?i=py&theme=dark" width="40" height="40" alt="Python" title="Python" /></a>&nbsp;
+      <a href="https://www.djangoproject.com"><img src="https://skillicons.dev/icons?i=django&theme=dark" width="40" height="40" alt="Django" title="Django" /></a>
+    </td>
   </tr>
   <tr>
     <td><b>Front-end</b></td>
-    <td><img src="https://skillicons.dev/icons?i=ts,vue,nuxtjs,react,vite&theme=dark" height="40" alt="TypeScript, Vue, Nuxt, React, Vite" /></td>
+    <td>
+      <a href="https://www.typescriptlang.org"><img src="https://skillicons.dev/icons?i=ts&theme=dark" width="40" height="40" alt="TypeScript" title="TypeScript" /></a>&nbsp;
+      <a href="https://vuejs.org"><img src="https://skillicons.dev/icons?i=vue&theme=dark" width="40" height="40" alt="Vue" title="Vue" /></a>&nbsp;
+      <a href="https://nuxt.com"><img src="https://skillicons.dev/icons?i=nuxtjs&theme=dark" width="40" height="40" alt="Nuxt" title="Nuxt" /></a>&nbsp;
+      <a href="https://react.dev"><img src="https://skillicons.dev/icons?i=react&theme=dark" width="40" height="40" alt="React" title="React" /></a>&nbsp;
+      <a href="https://vite.dev"><img src="https://skillicons.dev/icons?i=vite&theme=dark" width="40" height="40" alt="Vite" title="Vite" /></a>
+    </td>
   </tr>
   <tr>
     <td><b>Data</b></td>
-    <td><img src="https://skillicons.dev/icons?i=mysql,mongodb,rabbitmq&theme=dark" height="40" alt="MySQL, MongoDB, RabbitMQ" /></td>
+    <td>
+      <a href="https://www.mysql.com"><img src="https://skillicons.dev/icons?i=mysql&theme=dark" width="40" height="40" alt="MySQL" title="MySQL" /></a>&nbsp;
+      <a href="https://www.mongodb.com"><img src="https://skillicons.dev/icons?i=mongodb&theme=dark" width="40" height="40" alt="MongoDB" title="MongoDB" /></a>&nbsp;
+      <a href="https://www.rabbitmq.com"><img src="https://skillicons.dev/icons?i=rabbitmq&theme=dark" width="40" height="40" alt="RabbitMQ" title="RabbitMQ" /></a>
+    </td>
   </tr>
   <tr>
     <td><b>Deploy &amp; Ops</b></td>
-    <td><img src="https://skillicons.dev/icons?i=docker,aws,vercel,githubactions&theme=dark" height="40" alt="Docker, AWS, Vercel, GitHub Actions" />&nbsp;<img src="assets/forge.svg" height="40" alt="Laravel Forge" /></td>
+    <td>
+      <a href="https://www.docker.com"><img src="https://skillicons.dev/icons?i=docker&theme=dark" width="40" height="40" alt="Docker" title="Docker" /></a>&nbsp;
+      <a href="https://aws.amazon.com"><img src="https://skillicons.dev/icons?i=aws&theme=dark" width="40" height="40" alt="AWS" title="AWS" /></a>&nbsp;
+      <a href="https://vercel.com"><img src="https://skillicons.dev/icons?i=vercel&theme=dark" width="40" height="40" alt="Vercel" title="Vercel" /></a>&nbsp;
+      <a href="https://github.com/features/actions"><img src="https://skillicons.dev/icons?i=githubactions&theme=dark" width="40" height="40" alt="GitHub Actions" title="GitHub Actions" /></a>&nbsp;
+      <a href="https://forge.laravel.com"><img src="assets/forge.svg" width="40" height="40" alt="Laravel Forge" title="Laravel Forge" /></a>
+    </td>
   </tr>
 </table>
 
