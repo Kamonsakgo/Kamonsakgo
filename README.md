@@ -84,8 +84,6 @@
   </tr>
 </table>
 
-<img src="assets/microservices-strip.jpg" alt="Isometric illustration of services connected by data streams" width="100%" />
-
 ## 📊 Dev Stats
 
 <a href="https://kamonsakgo.github.io/Kamonsakgo/">
